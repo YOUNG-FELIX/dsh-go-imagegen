@@ -1,6 +1,6 @@
 # dsh-go-imagegen
 
-> Forked from **@little-traincar/dsh-imagegen@0.4.1** (MIT), originally adapted for dsh-go by **ccch1mneyyy**, now maintained by **young-felix**. The original copyright notice remains in [LICENSE](LICENSE).
+> Forked from **@little-traincar/dsh-imagegen@0.4.1** (MIT), adapted for dsh-go and maintained by **young-felix**. The original copyright notice remains in [LICENSE](LICENSE).
 
 [English](README.md) | [简体中文](README.zh.md)
 
@@ -103,8 +103,8 @@ Generated files and imagegen settings remain until the user explicitly removes t
 
 This project is a fork of **@little-traincar/dsh-imagegen** (v0.4.1) by the
 little-traincar contributors, used under the MIT License. The dsh-go
-adaptation was originally developed by **ccch1mneyyy**; the package is now
-maintained and published by **young-felix**. Upstream copyright notices are
+adaptation is developed, maintained and published by **young-felix**.
+Upstream copyright notices are
 preserved in [LICENSE](LICENSE).
 
 ## License

@@ -2,11 +2,10 @@
   "name": "dsh-go-imagegen",
   "version": "0.7.3",
   "description": "DSH / dsh-go 图片、视频与语音面板：自动汇总宿主供应商，显式 provider/model 单次调用，失败不自动换源；原子配置写入与可恢复视频任务。",
-  "author": "ccch1mneyyy",
+  "author": "young-felix",
   "contributors": [
     "little-traincar contributors — original dsh-imagegen (@little-traincar/dsh-imagegen)",
-    "ccch1mneyyy — dsh-go adaptation (original author)",
-    "young-felix — maintainer"
+    "young-felix — dsh-go adaptation, author and maintainer"
   ],
   "license": "MIT",
   "publishConfig": {

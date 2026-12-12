@@ -1,6 +1,6 @@
 # dsh-go-imagegen（画师）
 
-> 基于 **@little-traincar/dsh-imagegen@0.4.1**（MIT）修改，dsh-go 适配最初由 **ccch1mneyyy** 开发，现由 **young-felix** 维护。原版权声明保留在 [LICENSE](LICENSE)。
+> 基于 **@little-traincar/dsh-imagegen@0.4.1**（MIT）修改，dsh-go 适配由 **young-felix** 开发与维护。原版权声明保留在 [LICENSE](LICENSE)。
 
 [English](README.md) | [简体中文](README.zh.md)
 
@@ -122,8 +122,8 @@ dsh plugin --profile web remove dsh-go-imagegen
 ## 致谢与来源
 
 本项目是 **@little-traincar/dsh-imagegen**（v0.4.1）的 fork，原作者为
-little-traincar contributors，遵循 MIT 许可证使用。dsh-go 适配最初由
-**ccch1mneyyy** 开发，现由 **young-felix** 维护与发布。上游版权声明
+little-traincar contributors，遵循 MIT 许可证使用。dsh-go 适配由
+**young-felix** 开发、维护与发布。上游版权声明
 完整保留在 [LICENSE](LICENSE) 中。
 
 ## License
