@@ -5,7 +5,8 @@
   "author": "ccch1mneyyy",
   "contributors": [
     "little-traincar contributors — original dsh-imagegen (@little-traincar/dsh-imagegen)",
-    "ccch1mneyyy — fork dsh-go-imagegen (maintainer)"
+    "ccch1mneyyy — dsh-go adaptation (original author)",
+    "young-felix — maintainer"
   ],
   "license": "MIT",
   "publishConfig": {

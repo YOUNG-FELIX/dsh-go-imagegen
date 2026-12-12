@@ -1,6 +1,6 @@
 # dsh-go-imagegen
 
-> Forked from **@little-traincar/dsh-imagegen@0.4.1** (MIT), maintained by **ccch1mneyyy**. The original copyright notice remains in LICENSE.
+> Forked from **@little-traincar/dsh-imagegen@0.4.1** (MIT), originally adapted for dsh-go by **ccch1mneyyy**, now maintained by **young-felix**. The original copyright notice remains in [LICENSE](LICENSE).
 
 [English](README.md) | [简体中文](README.zh.md)
 
@@ -99,6 +99,14 @@ dsh plugin --profile web remove dsh-go-imagegen
 
 Generated files and imagegen settings remain until the user explicitly removes them.
 
+## Acknowledgements
+
+This project is a fork of **@little-traincar/dsh-imagegen** (v0.4.1) by the
+little-traincar contributors, used under the MIT License. The dsh-go
+adaptation was originally developed by **ccch1mneyyy**; the package is now
+maintained and published by **young-felix**. Upstream copyright notices are
+preserved in [LICENSE](LICENSE).
+
 ## License
 
-MIT
+[MIT](LICENSE)
