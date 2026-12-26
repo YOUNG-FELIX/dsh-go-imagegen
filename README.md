@@ -1,6 +1,6 @@
 # dsh-go-imagegen
 
-> Forked from **@little-traincar/dsh-imagegen@0.4.1** (MIT), adapted for dsh-go and maintained by **young-felix**. The original copyright notice remains in [LICENSE](LICENSE).
+> Forked from **@little-traincar/dsh-imagegen@0.4.1** (MIT), maintained by **ccch1mneyyy**. The original copyright notice remains in LICENSE.
 
 [English](README.md) | [简体中文](README.zh.md)
 
@@ -70,7 +70,7 @@ Supported kinds are `openai`, `mm`, `wanx`, `pollinations`, `gen-task`, `workbud
 - Local reference images are limited to the workspace, `/sdcard`, and the host attachment cache; maximum 6MB with real type checks.
 - Settings HTTP routes require both a loopback peer and an exact loopback Host.
 
-Default output directories are `/sdcard/Download/DSH-Go/generated-images` and `generated-videos`. Image writes use temporary files and atomic rename.
+`outDir` is a base directory (default `/sdcard/Download/DSH-Go`, or the home directory on hosts without `/sdcard/Download`). Images, videos and audio land in its `generate_image/`, `generate_video/` and `generate_audio/` subdirectories; optional `imageDir` / `videoDir` / `audioDir` settings override each type with an explicit path. Image writes use temporary files and atomic rename.
 
 ## Install and reload
 
@@ -99,14 +99,6 @@ dsh plugin --profile web remove dsh-go-imagegen
 
 Generated files and imagegen settings remain until the user explicitly removes them.
 
-## Acknowledgements
-
-This project is a fork of **@little-traincar/dsh-imagegen** (v0.4.1) by the
-little-traincar contributors, used under the MIT License. The dsh-go
-adaptation is developed, maintained and published by **young-felix**.
-Upstream copyright notices are
-preserved in [LICENSE](LICENSE).
-
 ## License
 
-[MIT](LICENSE)
+MIT

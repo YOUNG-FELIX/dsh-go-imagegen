@@ -1,5 +1,16 @@
 ## 0.7.3
 
+## 0.7.5 - 2026-12-13
+
+- feat: 按类型分目录落盘。`outDir` 改为基目录（留空默认 `/sdcard/Download/DSH-Go`，无此目录的主机回落到用户主目录），图片/视频/音频分别写入 `generate_image/`、`generate_video/`、`generate_audio/` 子目录（自动创建）；新增可选 `imageDir` / `videoDir` / `audioDir` 单项覆盖，优先级：单项目录 > outDir + 子目录 > 默认基目录。`/imagegen/<file>` 静态路由同步指向图片目录；自检输出新增 `dirs` 三个实际目录。
+- ⚠️ 行为变更：旧版 `outDir` 直接就是落盘目录，新版会多一层 `generate_*` 子目录，老用户升级后文件位置会变。迁移建议：把 `outDir` 指向原目录的父目录，或用 `imageDir`/`videoDir`/`audioDir` 固定旧路径。
+
+
+## 0.7.4 - 2026-12-13
+
+- fix(meta): 放宽 engines.dsh 上界到 <0.4.0-0，兼容 dsh 0.3.0-rc.1（此前 <0.3.0-0 会让插件在 0.3.0 系宿主下被整包跳过）
+
+
 - 修正：方舟首帧 / 首尾帧生成不再传 `ratio`（方舟规定输出比例跟随首帧图，传了会 400 InvalidParameter.TaskTypeConstraint）。
 - 新增：App 附件目录 `$DSH_HOME/attachments` 加入参考图白名单，聊天里直接带的图可以当首帧/改图参考。
 

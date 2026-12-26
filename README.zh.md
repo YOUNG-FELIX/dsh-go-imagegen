@@ -1,6 +1,6 @@
 # dsh-go-imagegen（画师）
 
-> 基于 **@little-traincar/dsh-imagegen@0.4.1**（MIT）修改，dsh-go 适配由 **young-felix** 开发与维护。原版权声明保留在 [LICENSE](LICENSE)。
+> 基于 **@little-traincar/dsh-imagegen@0.4.1**（MIT）修改，由 **ccch1mneyyy** 维护。原版权声明保留在 LICENSE。
 
 [English](README.md) | [简体中文](README.zh.md)
 
@@ -91,7 +91,7 @@ generate_video(task_id="task_xxx")
 
 ## 输出与保存
 
-默认图片目录：`/sdcard/Download/DSH-Go/generated-images`；视频目录：`/sdcard/Download/DSH-Go/generated-videos`。图片先写同目录临时文件再原子重命名。输出方式可选内嵌附件、仅链接、只落盘。
+`outDir` 是基目录（默认 `/sdcard/Download/DSH-Go`，无 `/sdcard/Download` 的主机回落到用户主目录）。图片、视频、音频分别落入其下的 `generate_image/`、`generate_video/`、`generate_audio/` 子目录；可选的 `imageDir` / `videoDir` / `audioDir` 可为单类指定固定路径。图片先写同目录临时文件再原子重命名。输出方式可选内嵌附件、仅链接、只落盘。
 
 ## 安装与重载
 
@@ -119,13 +119,6 @@ dsh plugin --profile web remove dsh-go-imagegen
 
 生成文件与 imagegen 配置默认保留，需要清理时由用户另行确认。
 
-## 致谢与来源
-
-本项目是 **@little-traincar/dsh-imagegen**（v0.4.1）的 fork，原作者为
-little-traincar contributors，遵循 MIT 许可证使用。dsh-go 适配由
-**young-felix** 开发、维护与发布。上游版权声明
-完整保留在 [LICENSE](LICENSE) 中。
-
 ## License
 
-[MIT](LICENSE)
+MIT
